@@ -1,0 +1,61 @@
+.App {
+  max-width: 600px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+}
+
+input {
+  width: 70%;
+  padding: 8px;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  padding: 8px 12px;
+  margin: 2px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.task-list {
+  margin-top: 20px;
+}
+
+.task-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  color: #fff;
+}
+
+.task-card.green {
+  background-color: #4caf50;
+}
+
+.task-card.yellow {
+  background-color: #ffeb3b;
+  color: #333;
+}
+
+.task-card.red {
+  background-color: #f44336;
+}
+
+.task-buttons button {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+.task-buttons button:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
